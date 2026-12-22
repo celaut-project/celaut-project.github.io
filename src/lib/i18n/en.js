@@ -619,27 +619,45 @@ export default {
 		// four node responsibilities duplicated the /depin page wholesale;
 		// those moved to `depin.responsibilities` and this stands on its own.
 		//
-		// The `stage` field is the honest part. Nodo is a running node with
-		// installers for two operating systems; Superapp is a repository with
-		// a README and no implementation behind it yet. Presenting the two as
-		// a matched pair of "implementations you can run today" was a claim
-		// the second one could not support.
+		// The two cards are different roles, not two of the same thing: Nodo
+		// is a node, Superapp is a light client that never runs services.
+		// `stage` is the honest part, so keep it in step with each repo.
 		implementations: {
 			eyebrow: 'The software',
-			heading: 'What exists today',
-			intro: 'The architecture is a specification, and anyone can implement a node against it. One implementation runs the network today; a second, a multi-platform superapp, is in alpha.',
+			heading: 'Two pieces, two roles',
+			intro: 'Nodo supplies the machines. Superapp puts Celaut in your hand. The architecture is an open specification: anyone can write their own node or client.',
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Running',
-					body: `The reference implementation, in Python3 and Rust. It executes services, negotiates cost with peers, settles payment on <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> or Bitcoin, provisions addresses and tokens, and resolves dependencies wherever they run. Installable on Linux with one command, and on Windows 11 through an official installer that provisions its own isolated Linux environment.`
+					stage: 'Alpha',
+					role: 'The node · runs services',
+					body: 'Turns your computer into part of the network. It is the reference implementation, written in Python3 and Rust.',
+					features: [
+						'Runs services in microVMs, locally or by delegating to other nodes',
+						'Prices each resource: CPU, memory, disk and traffic',
+						`Gets paid and pays in <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> or Bitcoin`,
+						'Chooses whom to work with by price and reputation'
+					],
+					platforms: 'Linux · Windows 11',
+					cta: 'Install Nodo'
 				},
 				{
 					name: 'Superapp',
 					stage: 'Alpha',
-					body: 'A multi-platform superapp (Android, iOS, macOS, Linux and more): make payments, connect to Celaut nodes and run service instances on them, of any type (AI and more), with an Ergo wallet built in. It is in alpha — pre-release APKs are published on GitHub and development is active, so expect rough edges.'
+					role: 'The client · uses services',
+					body: 'Use Celaut services with no intermediaries. It connects to nodes as a client and pays them from its own wallet.',
+					features: [
+						'Chat with services and send them files',
+						'Make quick decisions by swiping cards',
+						'Picks a node by price and reputation',
+						'Built-in Ergo and Bitcoin wallets',
+						'Optional connection over Tor'
+					],
+					platforms: 'Android · Linux · macOS · iOS (unsigned IPA)',
+					cta: 'Download'
 				}
 			],
+			link: 'Superapp finds a node, pays it and opens the service. Nodo runs it, or delegates it to another node.',
 			note: 'Nothing here is a placeholder for something that already works elsewhere. What runs, runs; what does not, says so.'
 		},
 
@@ -1352,7 +1370,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Install Nodo — Celaut',
-			description: 'Install a Celaut node (Nodo) on Linux, Windows, or macOS.'
+			description: 'Install a Celaut node (Nodo) on Linux or Windows.'
 		},
 		topbarTitle: 'Install Nodo',
 		heading: 'Run a Celaut Node',

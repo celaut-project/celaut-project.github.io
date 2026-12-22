@@ -544,20 +544,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'ソフトウェア',
-			heading: '今日あるもの',
-			intro: 'このアーキテクチャは仕様であり、誰でもそれに沿ってノードを実装できます。現在ネットワークを動かしている実装は一つ、マルチプラットフォーム対応のスーパーアプリである二つ目はアルファ段階です。',
+			heading: "2つの部品、2つの役割",
+			intro: "Nodo はマシンを提供し、Superapp は Celaut を手のひらに届けます。アーキテクチャはオープンな仕様であり、誰でも独自のノードやクライアントを作れます。",
 			items: [
 				{
 					name: 'Nodo',
-					stage: '稼働中',
-					body: `Python3 と Rust によるリファレンス実装です。サービスを実行し、ピアとコストを交渉し、<a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a>またはBitcoinで支払いを決済し、アドレスとトークンを払い出し、依存関係がどこで走っていても解決します。Linux ではコマンド一つで、Windows 11 では専用の隔離 Linux 環境を用意する公式インストーラーで導入できます。`
+					stage: "アルファ",
+					role: "ノード · サービスを実行する",
+					body: "あなたのコンピュータをネットワークの一部にします。Python3 と Rust で書かれたリファレンス実装です。",
+					features: [
+						"サービスを microVM で実行（自分で、または他のノードに委任して）",
+						"CPU、メモリ、ディスク、通信量のリソースごとに価格を設定",
+						"<a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> または Bitcoin で支払いを受け、支払う",
+						"価格と評判をもとに取引相手を選ぶ"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Nodo をインストール"
 				},
 				{
 					name: 'Superapp',
-					stage: 'アルファ',
-					body: 'マルチプラットフォーム対応のスーパーアプリ（Android、iOS、macOS、Linux など）。支払いを行い、Celaut ノードに接続し、そこであらゆる種類（AI など）のサービスインスタンスを実行できます。Ergo ウォレットを内蔵しています。アルファ段階で、プレリリースの APK が GitHub で公開され、開発は活発です。粗い部分があることをご承知ください。'
+					stage: "アルファ",
+					role: "クライアント · サービスを利用する",
+					body: "仲介者なしで Celaut のサービスを利用できます。クライアントとしてノードに接続し、自分のウォレットから支払います。",
+					features: [
+						"サービスとチャットし、ファイルを送る",
+						"カードをスワイプして素早く判断",
+						"価格と評判でノードを選ぶ",
+						"Ergo と Bitcoin のウォレットを内蔵",
+						"Tor 経由の接続も選択可能"
+					],
+					platforms: "Android · Linux · macOS · iOS (未署名の IPA)",
+					cta: "ダウンロード"
 				}
 			],
+			link: "Superapp はノードを見つけて支払いをし、サービスを開きます。Nodo はそれを実行するか、別のノードに委任します。",
 			note: 'ここにあるものは、どこかで既に動いている何かの穴埋めではありません。動くものは動く、動かないものはそう言う。'
 		},
 		applications: {
@@ -1266,7 +1286,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Nodoをインストールする — Celaut',
-			description: 'Linux、Windows、macOSにCelautのノード(Nodo)をインストールする。'
+			description: "Linux または Windows に Celaut ノード（Nodo）をインストールします。"
 		},
 		topbarTitle: 'Nodoをインストール',
 		heading: 'Celautのノードを動かす',

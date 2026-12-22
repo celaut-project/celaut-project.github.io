@@ -545,20 +545,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Die Software',
-			heading: 'Was es heute gibt',
-			intro: 'Die Architektur ist eine Spezifikation, und jeder kann einen Node dagegen implementieren. Eine Implementierung betreibt das Netz heute; eine zweite, eine plattformübergreifende Super-App, befindet sich in der Alpha-Phase.',
+			heading: "Zwei Teile, zwei Rollen",
+			intro: "Nodo stellt die Maschinen. Superapp legt dir Celaut in die Hand. Die Architektur ist eine offene Spezifikation: Jeder kann einen eigenen Node oder Client schreiben.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Läuft',
-					body: `Die Referenzimplementierung, in Python3 und Rust. Sie führt Services aus, verhandelt Kosten mit Peers, wickelt Zahlungen über <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> oder Bitcoin ab, stellt Adressen und Tokens bereit und löst Abhängigkeiten auf, wo immer sie laufen. Unter Linux mit einem einzigen Befehl installierbar, unter Windows 11 über einen offiziellen Installer, der seine eigene isolierte Linux-Umgebung einrichtet.`
+					stage: "Alpha",
+					role: "Der Node · führt Services aus",
+					body: "Macht deinen Computer zu einem Teil des Netzwerks. Es ist die Referenzimplementierung, geschrieben in Python3 und Rust.",
+					features: [
+						"Führt Services in microVMs aus, lokal oder durch Delegation an andere Nodes",
+						"Bepreist jede Ressource: CPU, Arbeitsspeicher, Speicherplatz und Datenverkehr",
+						"Wird in <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> oder Bitcoin bezahlt und zahlt damit",
+						"Wählt nach Preis und Reputation, mit wem er zusammenarbeitet"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Nodo installieren"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alpha',
-					body: 'Eine plattformübergreifende Super-App (Android, iOS, macOS, Linux und mehr): Zahlungen tätigen, sich mit Celaut-Nodes verbinden und darauf Service-Instanzen jeder Art (KI und mehr) ausführen, mit integrierter Ergo-Wallet. Sie ist in der Alpha-Phase — Vorabversionen als APK erscheinen auf GitHub, die Entwicklung läuft aktiv, mit Ecken und Kanten ist also zu rechnen.'
+					stage: "Alpha",
+					role: "Der Client · nutzt Services",
+					body: "Nutze Celaut-Services ohne Mittelsleute. Er verbindet sich als Client mit Nodes und bezahlt sie aus seiner eigenen Wallet.",
+					features: [
+						"Mit Services chatten und ihnen Dateien senden",
+						"Schnelle Entscheidungen durch Wischen von Karten",
+						"Wählt einen Node nach Preis und Reputation",
+						"Integrierte Ergo- und Bitcoin-Wallets",
+						"Optionale Verbindung über Tor"
+					],
+					platforms: "Android · Linux · macOS · iOS (unsignierte IPA)",
+					cta: "Herunterladen"
 				}
 			],
+			link: "Superapp findet einen Node, bezahlt ihn und öffnet den Service. Nodo führt ihn aus oder delegiert ihn an einen anderen Node.",
 			note: 'Nichts hier ist ein Platzhalter für etwas, das anderswo schon funktioniert. Was läuft, läuft; was nicht läuft, sagt es.'
 		},
 		applications: {
@@ -1267,7 +1287,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Nodo installieren — Celaut',
-			description: 'Installiere einen Celaut-Node (Nodo) unter Linux, Windows oder macOS.'
+			description: "Installiere einen Celaut-Node (Nodo) unter Linux oder Windows."
 		},
 		topbarTitle: 'Nodo installieren',
 		heading: 'Betreibe einen Celaut-Node',

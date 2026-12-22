@@ -543,20 +543,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: '소프트웨어',
-			heading: '오늘 존재하는 것',
-			intro: '이 아키텍처는 명세이며, 누구든 그에 맞춰 노드를 구현할 수 있습니다. 오늘은 하나의 구현이 네트워크를 움직이고, 멀티플랫폼 슈퍼앱인 두 번째 구현은 알파 단계입니다.',
+			heading: "두 조각, 두 역할",
+			intro: "Nodo는 기계를 제공하고, Superapp은 Celaut를 손안에 담아 줍니다. 아키텍처는 열린 명세여서, 누구나 자신만의 노드나 클라이언트를 만들 수 있습니다.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: '가동 중',
-					body: `Python3와 Rust로 만든 레퍼런스 구현입니다. 서비스를 실행하고, 피어와 비용을 협상하며, <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> 또는 Bitcoin으로 대금을 정산하고, 주소와 토큰을 발급하고, 의존성이 어디서 돌든 해결합니다. 리눅스에서는 명령 한 줄로, Windows 11에서는 자체 격리 리눅스 환경을 준비하는 공식 설치 프로그램으로 설치합니다.`
+					stage: "알파",
+					role: "노드 · 서비스를 실행",
+					body: "당신의 컴퓨터를 네트워크의 일부로 만듭니다. Python3와 Rust로 작성된 참조 구현입니다.",
+					features: [
+						"서비스를 microVM에서 직접 실행하거나 다른 노드에 위임",
+						"CPU, 메모리, 디스크, 트래픽 등 자원별로 가격 책정",
+						"<a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> 또는 Bitcoin으로 대금을 받고 지불",
+						"가격과 평판을 기준으로 거래 상대를 선택"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Nodo 설치"
 				},
 				{
 					name: 'Superapp',
-					stage: '알파',
-					body: '멀티플랫폼 슈퍼앱(Android, iOS, macOS, Linux 등): 결제를 하고, Celaut 노드에 연결하고, 그 위에서 모든 종류(AI 등)의 서비스 인스턴스를 실행하며, Ergo 지갑이 내장되어 있습니다. 알파 단계로, 사전 릴리스 APK가 GitHub에 공개되어 있고 개발이 활발하니 거친 부분이 있을 수 있습니다.'
+					stage: "알파",
+					role: "클라이언트 · 서비스를 사용",
+					body: "중개자 없이 Celaut 서비스를 사용하세요. 클라이언트로서 노드에 접속하고 자체 지갑으로 비용을 지불합니다.",
+					features: [
+						"서비스와 대화하고 파일 보내기",
+						"카드를 넘기며 빠르게 결정",
+						"가격과 평판을 기준으로 노드 선택",
+						"Ergo 및 Bitcoin 지갑 내장",
+						"Tor를 통한 연결 선택 가능"
+					],
+					platforms: "Android · Linux · macOS · iOS (서명되지 않은 IPA)",
+					cta: "다운로드"
 				}
 			],
+			link: "Superapp은 노드를 찾아 비용을 지불하고 서비스를 엽니다. Nodo는 그 서비스를 실행하거나 다른 노드에 위임합니다.",
 			note: '여기 있는 어느 것도 다른 데서 이미 동작하는 무언가의 자리를 대신 채우고 있지 않습니다. 되는 것은 된다고, 안 되는 것은 안 된다고 말합니다.'
 		},
 		applications: {
@@ -1265,7 +1285,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Nodo 설치 — Celaut',
-			description: '리눅스, 윈도우, macOS에 Celaut 노드(Nodo)를 설치한다.'
+			description: "Linux 또는 Windows에 Celaut 노드(Nodo)를 설치하세요."
 		},
 		topbarTitle: 'Nodo 설치',
 		heading: 'Celaut 노드를 돌려라',

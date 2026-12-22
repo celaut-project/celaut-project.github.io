@@ -544,20 +544,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Phần mềm',
-			heading: 'Hôm nay có gì',
-			intro: 'Kiến trúc là một bản đặc tả, và ai cũng có thể triển khai một node dựa trên nó. Hiện một bản triển khai đang vận hành mạng; bản thứ hai, một siêu ứng dụng đa nền tảng, đang ở giai đoạn alpha.',
+			heading: "Hai mảnh ghép, hai vai trò",
+			intro: "Nodo cung cấp máy móc. Superapp đặt Celaut vào tay bạn. Kiến trúc là một bản đặc tả mở: ai cũng có thể tự viết node hoặc client của riêng mình.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Đang chạy',
-					body: `Hiện thực tham chiếu, viết bằng Python3 và Rust. Nó thực thi dịch vụ, thương lượng chi phí với các peer, tất toán thanh toán trên <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> hoặc Bitcoin, cấp địa chỉ và token, và giải quyết phụ thuộc dù chúng chạy ở đâu. Cài trên Linux bằng một lệnh, và trên Windows 11 qua một trình cài đặt chính thức, tự dựng môi trường Linux cách ly riêng.`
+					stage: "Alpha",
+					role: "Node · chạy dịch vụ",
+					body: "Biến máy tính của bạn thành một phần của mạng. Đây là bản hiện thực tham chiếu, viết bằng Python3 và Rust.",
+					features: [
+						"Chạy dịch vụ trong microVM, tại chỗ hoặc ủy thác cho node khác",
+						"Định giá từng tài nguyên: CPU, bộ nhớ, đĩa và lưu lượng",
+						"Nhận và trả tiền bằng <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> hoặc Bitcoin",
+						"Chọn đối tác theo giá và uy tín"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Cài đặt Nodo"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alpha',
-					body: 'Một siêu ứng dụng đa nền tảng (Android, iOS, macOS, Linux và hơn thế): thực hiện thanh toán, kết nối với các node Celaut và chạy trên đó các phiên bản dịch vụ thuộc mọi loại (AI và hơn thế), tích hợp sẵn ví Ergo. Ứng dụng đang ở giai đoạn alpha — các APK tiền phát hành được đăng trên GitHub và việc phát triển vẫn tiếp diễn, nên có thể còn chỗ chưa mượt.'
+					stage: "Alpha",
+					role: "Client · dùng dịch vụ",
+					body: "Dùng dịch vụ Celaut không cần trung gian. Ứng dụng kết nối tới node với tư cách client và trả phí từ ví của chính nó.",
+					features: [
+						"Trò chuyện với dịch vụ và gửi tệp cho chúng",
+						"Quyết định nhanh bằng cách vuốt thẻ",
+						"Chọn node theo giá và uy tín",
+						"Tích hợp ví Ergo và Bitcoin",
+						"Tùy chọn kết nối qua Tor"
+					],
+					platforms: "Android · Linux · macOS · iOS (IPA chưa ký)",
+					cta: "Tải xuống"
 				}
 			],
+			link: "Superapp tìm một node, trả phí cho node đó và mở dịch vụ. Nodo chạy dịch vụ, hoặc ủy thác cho một node khác.",
 			note: 'Ở đây không có gì đứng thế chỗ cho một thứ đã chạy được ở nơi khác. Cái gì chạy thì chạy; cái gì chưa, thì nói rõ.'
 		},
 		applications: {
@@ -1266,7 +1286,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Cài Nodo — Celaut',
-			description: 'Cài một node Celaut (Nodo) trên Linux, Windows hoặc macOS.'
+			description: "Cài một node Celaut (Nodo) trên Linux hoặc Windows."
 		},
 		topbarTitle: 'Cài Nodo',
 		heading: 'Chạy một node Celaut',

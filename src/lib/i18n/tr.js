@@ -545,20 +545,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Yazılım',
-			heading: 'Bugün ne var',
-			intro: 'Mimari bir şartnamedir ve herkes ona göre bir düğüm uygulayabilir. Bugün ağı tek bir uygulama çalıştırıyor; ikincisi, çok platformlu bir süper uygulama, alfa aşamasında.',
+			heading: "İki parça, iki rol",
+			intro: "Nodo makineleri sağlar. Superapp ise Celaut’u elinize verir. Mimari açık bir şartnamedir: herkes kendi düğümünü ya da istemcisini yazabilir.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Çalışıyor',
-					body: `Python3 ve Rust ile yazılmış referans uygulama. Servisleri çalıştırır, eşlerle maliyet pazarlığı yapar, ödemeleri <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> ya da Bitcoin üzerinde sonuçlandırır, adres ve jeton sağlar, bağımlılıkları nerede çalışırlarsa çalışsınlar çözer. Linux'ta tek komutla, Windows 11'de ise kendi yalıtılmış Linux ortamını kuran resmî bir yükleyiciyle kurulur.`
+					stage: "Alfa",
+					role: "Düğüm · servisleri çalıştırır",
+					body: "Bilgisayarınızı ağın bir parçasına dönüştürür. Python3 ve Rust ile yazılmış referans uygulamadır.",
+					features: [
+						"Servisleri microVM’lerde, yerel olarak ya da başka düğümlere devrederek çalıştırır",
+						"Her kaynağı ayrı fiyatlandırır: CPU, bellek, disk ve trafik",
+						"<a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> ya da Bitcoin ile ödeme alır ve yapar",
+						"Kiminle çalışacağını fiyata ve itibara göre seçer"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Nodo’yu kur"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alfa',
-					body: 'Çok platformlu bir süper uygulama (Android, iOS, macOS, Linux ve daha fazlası): ödeme yapın, Celaut düğümlerine bağlanın ve onlar üzerinde her türden (yapay zekâ ve daha fazlası) servis örnekleri çalıştırın; yerleşik Ergo cüzdanı ile. Alfa aşamasında — ön sürüm APK’ları GitHub’da yayımlanıyor ve geliştirme sürüyor, dolayısıyla pürüzler olabilir.'
+					stage: "Alfa",
+					role: "İstemci · servisleri kullanır",
+					body: "Celaut servislerini aracısız kullanın. Düğümlere istemci olarak bağlanır ve kendi cüzdanından ödeme yapar.",
+					features: [
+						"Servislerle sohbet edin ve onlara dosya gönderin",
+						"Kartları kaydırarak hızlı karar verin",
+						"Düğümü fiyata ve itibara göre seçer",
+						"Yerleşik Ergo ve Bitcoin cüzdanları",
+						"İsteğe bağlı Tor bağlantısı"
+					],
+					platforms: "Android · Linux · macOS · iOS (imzasız IPA)",
+					cta: "İndir"
 				}
 			],
+			link: "Superapp bir düğüm bulur, ona ödeme yapar ve servisi açar. Nodo servisi çalıştırır ya da başka bir düğüme devreder.",
 			note: 'Burada hiçbir şey, başka bir yerde zaten çalışan bir şeyin yerini geçici olarak tutmuyor. Çalışan çalışır; çalışmayan da bunu söyler.'
 		},
 		applications: {
@@ -1267,7 +1287,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Nodo Kurulumu — Celaut',
-			description: "Linux, Windows ya da macOS üzerinde bir Celaut node'u (Nodo) kur."
+			description: "Linux ya da Windows üzerinde bir Celaut düğümü (Nodo) kurun."
 		},
 		topbarTitle: 'Nodo kur',
 		heading: "Bir Celaut node'u çalıştır",

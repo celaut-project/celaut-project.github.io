@@ -541,20 +541,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: '软件',
-			heading: '今天已有什么',
-			intro: '该架构是一份规范，任何人都可以据此实现节点。目前有一个实现在运行网络；第二个是跨平台超级应用，处于 Alpha 阶段。',
+			heading: "两个组件，两种角色",
+			intro: "Nodo 提供机器，Superapp 把 Celaut 交到你手中。该架构是一份开放规范：任何人都可以编写自己的节点或客户端。",
 			items: [
 				{
 					name: 'Nodo',
-					stage: '运行中',
-					body: `参考实现，用 Python3 与 Rust 编写。它执行服务、与对等节点协商成本、在 <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> 或 Bitcoin 上结算款项、分配地址与令牌，并解析依赖——无论依赖在何处运行。在 Linux 上一条命令即可安装，在 Windows 11 上通过官方安装程序安装，后者会自行准备一个隔离的 Linux 环境。`
+					stage: "Alpha",
+					role: "节点 · 运行服务",
+					body: "让你的电脑成为网络的一部分。它是参考实现，用 Python3 和 Rust 编写。",
+					features: [
+						"在 microVM 中运行服务，可在本地运行，也可委派给其他节点",
+						"为每种资源定价：CPU、内存、磁盘和流量",
+						"使用 <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> 或 Bitcoin 收款和付款",
+						"根据价格和信誉选择合作对象"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "安装 Nodo"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alpha',
-					body: '一款跨平台超级应用（Android、iOS、macOS、Linux 等）：可进行支付、连接 Celaut 节点，并在节点上运行任意类型（AI 等）的服务实例，内置 Ergo 钱包。目前处于 Alpha 阶段——预发布 APK 已在 GitHub 发布，开发仍在积极进行，难免有粗糙之处。'
+					stage: "Alpha",
+					role: "客户端 · 使用服务",
+					body: "无需中介即可使用 Celaut 服务。它以客户端身份连接节点，并用自己的钱包付款。",
+					features: [
+						"与服务聊天并向其发送文件",
+						"滑动卡片，快速做出决定",
+						"根据价格和信誉挑选节点",
+						"内置 Ergo 和 Bitcoin 钱包",
+						"可选通过 Tor 连接"
+					],
+					platforms: "Android · Linux · macOS · iOS (未签名 IPA)",
+					cta: "下载"
 				}
 			],
+			link: "Superapp 找到节点、向其付款并打开服务。Nodo 负责运行服务，或将其委派给另一个节点。",
 			note: '这里没有任何东西是在替某个别处已经跑起来的东西占位。能跑的就是能跑；不能跑的，它自己会说明。'
 		},
 		applications: {
@@ -1263,7 +1283,7 @@ export default {
 	install: {
 		meta: {
 			title: '安装 Nodo — Celaut',
-			description: '在 Linux、Windows 或 macOS 上安装一个 Celaut 节点(Nodo)。'
+			description: "在 Linux 或 Windows 上安装 Celaut 节点（Nodo）。"
 		},
 		topbarTitle: '安装 Nodo',
 		heading: '运行一个 Celaut 节点',

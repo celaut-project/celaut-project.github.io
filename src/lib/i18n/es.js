@@ -546,20 +546,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'El software',
-			heading: 'Qué existe hoy',
-			intro: 'La arquitectura es una especificación, y cualquiera puede implementar un nodo contra ella. Una implementación mueve la red hoy; una segunda, una superapp multiplataforma, está en alfa.',
+			heading: 'Dos piezas, dos papeles',
+			intro: 'Nodo pone las máquinas. Superapp pone Celaut en tu mano. La arquitectura es una especificación abierta: cualquiera puede escribir su propio nodo o su propio cliente.',
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'En marcha',
-					body: `La implementación de referencia, en Python3 y Rust. Ejecuta servicios, negocia el coste con los pares, liquida los pagos en <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> o en Bitcoin, provee direcciones y tokens, y resuelve dependencias se ejecuten donde se ejecuten. Se instala en Linux con un solo comando, y en Windows 11 mediante un instalador oficial que prepara su propio entorno Linux aislado.`
+					stage: 'Alfa',
+					role: 'El nodo · ejecuta servicios',
+					body: 'Convierte tu ordenador en parte de la red. Es la implementación de referencia, escrita en Python3 y Rust.',
+					features: [
+						'Ejecuta servicios en microVMs, localmente o delegando en otros nodos',
+						'Fija precios por recurso: CPU, memoria, disco y tráfico',
+						`Cobra y paga en <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> o Bitcoin`,
+						'Elige con quién trabajar según precio y reputación'
+					],
+					platforms: 'Linux · Windows 11',
+					cta: 'Instalar Nodo'
 				},
 				{
 					name: 'Superapp',
 					stage: 'Alfa',
-					body: 'Una superapp multiplataforma (Android, iOS, macOS, Linux y más): permite realizar pagos, conectarse a nodos de Celaut y ejecutar en ellos instancias de servicios de cualquier tipo (IA y más), con una cartera Ergo integrada. Está en alfa: los APK de preversión se publican en GitHub y el desarrollo está activo, así que cabe esperar asperezas.'
+					role: 'El cliente · usa servicios',
+					body: 'Usa servicios de Celaut sin intermediarios. Se conecta a los nodos como cliente y les paga desde su propia cartera.',
+					features: [
+						'Chatea con servicios y envíales archivos',
+						'Toma decisiones rápidas deslizando tarjetas',
+						'Elige nodo según precio y reputación',
+						'Carteras Ergo y Bitcoin integradas',
+						'Conexión opcional por Tor'
+					],
+					platforms: 'Android · Linux · macOS · iOS (IPA sin firmar)',
+					cta: 'Descargar'
 				}
 			],
+			link: 'Superapp encuentra un nodo, le paga y abre el servicio. Nodo lo ejecuta, o lo delega en otro nodo.',
 			note: 'Aquí nada es un marcador de posición de algo que ya funciona en otra parte. Lo que funciona, funciona; lo que no, lo dice.'
 		},
 		applications: {
@@ -1268,7 +1288,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Instalar Nodo — Celaut',
-			description: 'Instala un nodo Celaut (Nodo) en Linux, Windows o macOS.'
+			description: 'Instala un nodo Celaut (Nodo) en Linux o Windows.'
 		},
 		topbarTitle: 'Instalar Nodo',
 		heading: 'Levanta un Nodo Celaut',

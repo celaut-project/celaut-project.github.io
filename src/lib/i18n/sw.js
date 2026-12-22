@@ -545,20 +545,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Programu',
-			heading: 'Kilichopo leo',
-			intro: 'Usanifu huu ni vipimo, na yeyote anaweza kutekeleza nodi kwa kuvifuata. Utekelezaji mmoja unaendesha mtandao leo; wa pili, programu kuu ya majukwaa mengi, uko katika hatua ya alfa.',
+			heading: "Vipande viwili, majukumu mawili",
+			intro: "Nodo hutoa mashine. Superapp inaweka Celaut mkononi mwako. Usanifu ni vipimo vilivyo wazi: mtu yeyote anaweza kuandika nodi yake au mteja wake.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Inafanya kazi',
-					body: `Utekelezaji wa marejeo, kwa Python3 na Rust. Huendesha huduma, hujadili gharama na nodi wenzake, hukamilisha malipo kwenye <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> au Bitcoin, hutoa anwani na tokeni, na hutatua utegemezi popote unapoendeshwa. Husakinishwa kwenye Linux kwa amri moja, na kwenye Windows 11 kupitia kisakinishi rasmi kinachojiandalia mazingira yake ya Linux yaliyotengwa.`
+					stage: "Alfa",
+					role: "Nodi · huendesha huduma",
+					body: "Hugeuza kompyuta yako kuwa sehemu ya mtandao. Ni utekelezaji wa marejeleo, ulioandikwa kwa Python3 na Rust.",
+					features: [
+						"Huendesha huduma ndani ya microVM, hapa au kwa kuzikabidhi kwa nodi nyingine",
+						"Huweka bei kwa kila rasilimali: CPU, kumbukumbu, diski na trafiki",
+						"Hulipwa na hulipa kwa <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> au Bitcoin",
+						"Huchagua wa kufanya naye kazi kulingana na bei na sifa"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Sakinisha Nodo"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alfa',
-					body: 'Programu kuu ya majukwaa mengi (Android, iOS, macOS, Linux na mengineyo): fanya malipo, unganisha na nodi za Celaut na uendeshe juu yake matukio ya huduma za aina yoyote (AI na zaidi), ikiwa na pochi ya Ergo ndani yake. Iko katika hatua ya alfa — APK za kabla ya toleo rasmi zinachapishwa GitHub na uendelezaji unaendelea, kwa hivyo tarajia kasoro chache.'
+					stage: "Alfa",
+					role: "Mteja · hutumia huduma",
+					body: "Tumia huduma za Celaut bila wapatanishi. Huunganishwa na nodi kama mteja na kuzilipa kutoka pochi yake mwenyewe.",
+					features: [
+						"Piga gumzo na huduma na uzitumie faili",
+						"Fanya maamuzi ya haraka kwa kutelezesha kadi",
+						"Huchagua nodi kulingana na bei na sifa",
+						"Pochi za Ergo na Bitcoin zimejengwa ndani",
+						"Muunganisho wa hiari kupitia Tor"
+					],
+					platforms: "Android · Linux · macOS · iOS (IPA isiyo na sahihi)",
+					cta: "Pakua"
 				}
 			],
+			link: "Superapp hutafuta nodi, huilipa na kufungua huduma. Nodo huiendesha, au huikabidhi kwa nodi nyingine.",
 			note: 'Hakuna kitu hapa kinachoshika nafasi ya kitu kinachofanya kazi mahali pengine. Kinachofanya kazi, kinafanya kazi; kisichofanya, kinasema hivyo.'
 		},
 		applications: {
@@ -1267,7 +1287,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Sakinisha Nodo — Celaut',
-			description: 'Sakinisha nodi ya Celaut (Nodo) kwenye Linux, Windows, au macOS.'
+			description: "Sakinisha nodi ya Celaut (Nodo) kwenye Linux au Windows."
 		},
 		topbarTitle: 'Sakinisha Nodo',
 		heading: 'Endesha Nodi ya Celaut',

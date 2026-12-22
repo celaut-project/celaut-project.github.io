@@ -546,20 +546,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Perangkat lunaknya',
-			heading: 'Apa yang ada hari ini',
-			intro: 'Arsitektur ini adalah sebuah spesifikasi, dan siapa pun dapat mengimplementasikan node berdasarkannya. Satu implementasi menjalankan jaringan saat ini; yang kedua, sebuah superapp lintas platform, berada pada tahap alfa.',
+			heading: "Dua bagian, dua peran",
+			intro: "Nodo menyediakan mesinnya. Superapp menaruh Celaut di tangan Anda. Arsitekturnya adalah spesifikasi terbuka: siapa pun bisa menulis node atau klien sendiri.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Berjalan',
-					body: `Implementasi rujukan, dalam Python3 dan Rust. Ia mengeksekusi layanan, menegosiasikan biaya dengan peer, menyelesaikan pembayaran di <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> atau Bitcoin, menyediakan alamat dan token, serta menyelesaikan dependensi di mana pun mereka berjalan. Bisa dipasang di Linux dengan satu perintah, dan di Windows 11 lewat pemasang resmi yang menyiapkan lingkungan Linux terisolasi miliknya sendiri.`
+					stage: "Alfa",
+					role: "Node · menjalankan layanan",
+					body: "Menjadikan komputer Anda bagian dari jaringan. Ini adalah implementasi acuan, ditulis dalam Python3 dan Rust.",
+					features: [
+						"Menjalankan layanan di microVM, secara lokal atau dengan mendelegasikannya ke node lain",
+						"Menetapkan harga tiap sumber daya: CPU, memori, disk, dan lalu lintas data",
+						"Dibayar dan membayar dengan <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> atau Bitcoin",
+						"Memilih mitra kerja berdasarkan harga dan reputasi"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Instal Nodo"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alfa',
-					body: 'Sebuah superapp lintas platform (Android, iOS, macOS, Linux, dan lainnya): lakukan pembayaran, terhubung ke node Celaut, dan jalankan instans layanan jenis apa pun di dalamnya (AI dan lainnya), dengan dompet Ergo bawaan. Aplikasi ini berstatus alfa — APK pra-rilis dipublikasikan di GitHub dan pengembangan terus berjalan, jadi masih ada bagian yang kasar.'
+					stage: "Alfa",
+					role: "Klien · menggunakan layanan",
+					body: "Gunakan layanan Celaut tanpa perantara. Terhubung ke node sebagai klien dan membayarnya dari dompetnya sendiri.",
+					features: [
+						"Mengobrol dengan layanan dan mengirim berkas",
+						"Ambil keputusan cepat dengan menggeser kartu",
+						"Memilih node berdasarkan harga dan reputasi",
+						"Dompet Ergo dan Bitcoin bawaan",
+						"Koneksi opsional lewat Tor"
+					],
+					platforms: "Android · Linux · macOS · iOS (IPA tanpa tanda tangan)",
+					cta: "Unduh"
 				}
 			],
+			link: "Superapp menemukan node, membayarnya, lalu membuka layanan. Nodo menjalankannya, atau mendelegasikannya ke node lain.",
 			note: 'Tidak ada satu pun di sini yang menjadi pengganti sementara bagi sesuatu yang sudah berjalan di tempat lain. Yang berjalan, berjalan; yang tidak, mengatakannya.'
 		},
 		applications: {
@@ -1268,7 +1288,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Pasang Nodo — Celaut',
-			description: 'Pasang node Celaut (Nodo) di Linux, Windows, atau macOS.'
+			description: "Instal node Celaut (Nodo) di Linux atau Windows."
 		},
 		topbarTitle: 'Pasang Nodo',
 		heading: 'Jalankan node Celaut',

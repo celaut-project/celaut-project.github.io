@@ -546,20 +546,40 @@ export default {
 		},
 		implementations: {
 			eyebrow: 'Software-ul',
-			heading: 'Ce există astăzi',
-			intro: 'Arhitectura este o specificație, iar oricine poate implementa un nod pornind de la ea. O implementare rulează rețeaua astăzi; a doua, o superaplicație multiplatformă, este în alfa.',
+			heading: "Două piese, două roluri",
+			intro: "Nodo oferă mașinile. Superapp îți pune Celaut în mână. Arhitectura este o specificație deschisă: oricine își poate scrie propriul nod sau client.",
 			items: [
 				{
 					name: 'Nodo',
-					stage: 'Funcțional',
-					body: `Implementarea de referință, în Python3 și Rust. Execută servicii, negociază costul cu perechile, decontează plățile pe <a href="https://ergo-basics.github.io/" target="_blank" rel="noopener noreferrer">Ergo</a> sau pe Bitcoin, furnizează adrese și token-uri și rezolvă dependențele oriunde ar rula acestea. Se instalează pe Linux cu o singură comandă, iar pe Windows 11 printr-un instalator oficial care își pregătește propriul mediu Linux izolat.`
+					stage: "Alfa",
+					role: "Nodul · rulează servicii",
+					body: "Îți transformă calculatorul într-o parte a rețelei. Este implementarea de referință, scrisă în Python3 și Rust.",
+					features: [
+						"Rulează servicii în microVM-uri, local sau delegându-le altor noduri",
+						"Stabilește prețul fiecărei resurse: CPU, memorie, disc și trafic",
+						"Încasează și plătește în <a href=\"https://ergo-basics.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo</a> sau Bitcoin",
+						"Alege cu cine lucrează în funcție de preț și reputație"
+					],
+					platforms: "Linux · Windows 11",
+					cta: "Instalează Nodo"
 				},
 				{
 					name: 'Superapp',
-					stage: 'Alfa',
-					body: 'O superaplicație multiplatformă (Android, iOS, macOS, Linux și altele): permite efectuarea de plăți, conectarea la noduri Celaut și rularea pe ele a unor instanțe de servicii de orice tip (IA și altele), cu un portofel Ergo integrat. Este în alfa — APK-uri de pre-lansare sunt publicate pe GitHub, iar dezvoltarea este activă, deci te poți aștepta la asperități.'
+					stage: "Alfa",
+					role: "Clientul · folosește servicii",
+					body: "Folosește servicii Celaut fără intermediari. Se conectează la noduri în calitate de client și le plătește din propriul portofel.",
+					features: [
+						"Discută cu serviciile și trimite-le fișiere",
+						"Ia decizii rapide glisând carduri",
+						"Alege nodul în funcție de preț și reputație",
+						"Portofele Ergo și Bitcoin integrate",
+						"Conexiune opțională prin Tor"
+					],
+					platforms: "Android · Linux · macOS · iOS (IPA nesemnat)",
+					cta: "Descarcă"
 				}
 			],
+			link: "Superapp găsește un nod, îl plătește și deschide serviciul. Nodo îl rulează sau îl deleagă altui nod.",
 			note: 'Nimic de aici nu ține locul a ceva ce funcționează deja în altă parte. Ce merge, merge; ce nu merge, o spune.'
 		},
 		applications: {
@@ -1268,7 +1288,7 @@ export default {
 	install: {
 		meta: {
 			title: 'Instalează Nodo — Celaut',
-			description: 'Instalează un nod Celaut (Nodo) pe Linux, Windows sau macOS.'
+			description: "Instalează un nod Celaut (Nodo) pe Linux sau Windows."
 		},
 		topbarTitle: 'Instalează Nodo',
 		heading: 'Rulează un nod Celaut',
